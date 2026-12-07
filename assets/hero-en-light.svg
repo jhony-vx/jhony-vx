@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="240" viewBox="0 0 840 240" role="img" aria-label="Jhony Rivera — Frontend Developer in Lima, Peru">
+  <defs>
+    <clipPath id="hero-clip-en-light">
+      <rect x="1" y="1" width="838" height="238" rx="18" />
+    </clipPath>
+    <linearGradient id="left-scrim-en-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#faf8f5" stop-opacity="0.96" />
+      <stop offset="46%" stop-color="#faf8f5" stop-opacity="0.88" />
+      <stop offset="68%" stop-color="#faf8f5" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#faf8f5" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    .dither { image-rendering: pixelated; image-rendering: crisp-edges; }
+    .pulse { animation: p 2.8s ease-in-out infinite; }
+    @keyframes p { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
+  </style>
+
+  <g clip-path="url(#hero-clip-en-light)">
+    <rect x="0" y="0" width="840" height="240" fill="#faf8f5" />
+    <image href="data:image/png;base64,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" x="0" y="0" width="840" height="240" preserveAspectRatio="none" class="dither" />
+    <rect x="0" y="0" width="840" height="240" fill="url(#left-scrim-en-light)" />
+  </g>
+
+  <rect x="1" y="1" width="838" height="238" rx="18" fill="none" stroke="#e2dbd0" stroke-width="1.2" />
+
+  <!-- Editorial eyebrow with terracotta pixel -->
+  <rect x="34" y="34" width="6" height="6" fill="#c85a24" class="pulse" />
+  <text x="49" y="41" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#3d372f">AVAILABLE FOR FRONTEND</text>
+
+  <!-- Main editorial title -->
+  <text x="34" y="114" class="sans" font-size="44" font-weight="700" letter-spacing="-1.2" fill="#161412">Jhony Rivera<tspan fill="#c85a24">.</tspan></text>
+  <text x="34" y="146" class="sans" font-size="15.5" font-weight="400" fill="#595248">Clear, accessible, and fast interfaces.</text>
+  <text x="34" y="168" class="sans" font-size="13.5" font-weight="400" fill="#736b60">Systems Engineering (UTP) · Full-stack foundation in Supabase &amp; PostgreSQL</text>
+
+  <!-- Footer strip -->
+  <line x1="34" y1="194" x2="430" y2="194" stroke="#e6dfd4" stroke-width="1" />
+  <text x="34" y="216" class="mono" font-size="11.2" fill="#736b60">LIMA, PERU  ·  @JHONY-VX  ·  <tspan fill="#c85a24" font-weight="600">jhony.tech</tspan></text>
+</svg>
